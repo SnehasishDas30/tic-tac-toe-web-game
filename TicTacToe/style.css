@@ -1,0 +1,278 @@
+/* RESET & BASE */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background: radial-gradient(circle at top left, #0f0c29, #302b63, #24243e);
+    color: #fff;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* START MENU */
+
+.start-menu{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:25px;
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+.start-menu h1{
+    font-size:4rem;
+    letter-spacing:5px;
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 40px #00ffff;
+}
+
+.start-menu button{
+    padding:18px 30px;
+    font-size:1.3rem;
+    border:none;
+    border-radius:12px;
+    background: #111;
+    color: #0ff;
+    cursor:pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+}
+
+.start-menu button:hover{
+    background:#0ff;
+    color:#111;
+    box-shadow: 0 0 20px #0ff, 0 0 40px #0ff, 0 0 60px #0ff;
+    transform: scale(1.05);
+}
+
+/* LEVEL MENU (same style as start menu) */
+
+#level-menu{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:25px;
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+/* HIDE */
+
+.hide{
+    display:none !important;
+}
+
+/* GAME STATS */
+
+.game-stats{
+    position:relative;
+    width:90%;
+    max-width:600px;
+    margin:auto;
+    margin-bottom: 15px;
+    font-size:1.2rem;
+    letter-spacing: 1px;
+}
+
+.top-left, .top-right{
+    position:absolute;
+    top:0;
+    font-weight:bold;
+    color: #0ff;
+    text-shadow: 0 0 8px #0ff, 0 0 16px #0ff;
+}
+
+.top-left{ left:0; }
+.top-right{ right:0; }
+
+/* GAME BOARD */
+
+.container{
+    height:75vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.game{
+    height:65vmin;
+    width:65vmin;
+    display:flex;
+    flex-wrap:wrap;
+    gap:1.5vmin;
+    background: rgba(255,255,255,0.05);
+    border-radius: 1rem;
+    padding: 1.5vmin;
+    box-shadow: 0 0 20px #0ff inset, 0 0 40px #0ff inset;
+    animation: boardFade 1s ease-in-out;
+}
+
+.box{
+    height:18vmin;
+    width:19.5vmin;
+    border-radius:1rem;
+    border:none;
+    font-size:8vmin;
+    background: rgba(0,255,255,0.05);
+    color: #0ff;
+    cursor:pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 5px #0ff, 0 0 15px #0ff inset;
+}
+
+.box:hover{
+    background: rgba(0,255,255,0.15);
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #0ff, 0 0 25px #0ff inset;
+}
+
+/* GAME CONTROLS */
+
+.game-controls{
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.game-controls button{
+    padding: 1rem 1.5rem;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 5px #000;
+}
+
+/* UNDO */
+
+#undo-btn{
+    background: #ff00ff;
+    color:white;
+    box-shadow: 0 0 15px #ff00ff, 0 0 30px #ff00ff inset;
+}
+
+#undo-btn:hover{
+    background:#ff66ff;
+    transform: scale(1.1);
+    box-shadow: 0 0 25px #ff00ff, 0 0 45px #ff00ff inset;
+}
+
+/* RESET */
+
+#reset-btn{
+    background: #00ffff;
+    color:#111;
+    box-shadow: 0 0 15px #00ffff, 0 0 30px #00ffff inset;
+}
+
+#reset-btn:hover{
+    background:#66ffff;
+    transform: scale(1.1);
+    box-shadow: 0 0 25px #00ffff, 0 0 45px #00ffff inset;
+}
+
+/* REDO */
+
+#redo-btn{
+    background: #ff8c00;
+    color:#111;
+    box-shadow: 0 0 15px #ff8c00, 0 0 30px #ff8c00 inset;
+}
+
+#redo-btn:hover{
+    background:#ffa500;
+    transform: scale(1.1);
+    box-shadow: 0 0 25px #ff8c00, 0 0 45px #ff8c00 inset;
+}
+
+/* BOTTOM STATS */
+.bottom-stats{
+    width: 320px;
+    margin: 20px auto;
+    }
+    
+    #pvp-stats div,
+    #bot-stats div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 10px;
+    border-bottom: 1px solid #ddd;
+    font-size: 18px;
+    font-weight: 500;
+    }
+
+/* WIN MESSAGE */
+
+.msg-container{
+    position:fixed;
+    top:0;
+    left:0;
+    height:100vh;
+    width:100%;
+    background: rgba(0,0,0,0.85);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:25px;
+    z-index:10;
+    animation: fadeIn 0.7s ease-in-out;
+}
+
+#msg{
+    font-size:3rem;
+    color:#ff0;
+    text-shadow: 0 0 15px #ff0, 0 0 30px #ff0, 0 0 50px #ff0;
+}
+
+#new-btn{
+    padding:1rem 1.5rem;
+    font-size:1.2rem;
+    border:none;
+    border-radius:1rem;
+    background:#00ff00;
+    color:#111;
+    cursor:pointer;
+    box-shadow: 0 0 15px #00ff00, 0 0 30px #00ff00 inset;
+    transition: all 0.3s ease;
+}
+
+#new-btn:hover{
+    background:#66ff66;
+    transform: scale(1.1);
+    box-shadow: 0 0 25px #00ff00, 0 0 45px #00ff00 inset;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeIn{
+    from {opacity:0; transform: scale(0.95);}
+    to {opacity:1; transform: scale(1);}
+}
+
+@keyframes boardFade{
+    from {opacity:0; transform: rotateY(-15deg);}
+    to {opacity:1; transform: rotateY(0);}
+}
+#back-btn{
+    background:#444;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    }
+    
+    #back-btn:hover{
+    background:#222;
+    }

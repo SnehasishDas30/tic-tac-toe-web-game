@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tic Tac Toe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- START MENU -->
+
+<div class="start-menu" id="start-menu">
+<h1>Tic Tac Toe</h1>
+
+<button id="pvp-btn">Player vs Player 🤼‍♂️</button>
+<button id="bot-btn">Player vs Bot 🤖</button>
+
+</div>
+
+<!-- BOT LEVEL SELECT -->
+
+<div class="start-menu hide" id="level-menu">
+<h1>Select Level</h1>
+
+<button id="easy-btn">Easy 🙂</button>
+<button id="medium-btn">Medium 😐</button>
+<button id="hard-btn">Hard 😈</button>
+
+</div>
+
+<!-- GAME AREA -->
+
+<div id="game-area" class="hide">
+
+<div class="game-stats">
+
+<div class="top-left">⏱ Time: <span id="time">0</span>s</div>
+<div class="top-right">👣 Moves: <span id="moves">0</span></div>
+
+</div>
+
+<h1>Tic Tac Toe</h1>
+
+<div class="container">
+<div class="game">
+
+<button class="box"></button>
+<button class="box"></button>
+<button class="box"></button>
+
+<button class="box"></button>
+<button class="box"></button>
+<button class="box"></button>
+
+<button class="box"></button>
+<button class="box"></button>
+<button class="box"></button>
+
+</div>
+</div>
+
+<div class="game-controls">
+<button id="undo-btn">Undo ⬅️</button>
+<button id="reset-btn">Reset 🔄</button>
+<button id="redo-btn">Redo ➡️</button>
+<button id="back-btn">Back</button>
+</div>
+
+<div class="bottom-stats">
+
+    <!-- Player vs Player Stats -->
+    <div id="pvp-stats">
+    
+    <div>Player1 Wins (O): <span id="p1wins">0</span></div>
+    <div>Player2 Wins (X): <span id="p2wins">0</span></div>
+    <div>Games: <span id="pvp-games">0</span></div>
+    
+    </div>
+    
+    <!-- Bot Stats -->
+    <div id="bot-stats" class="hide">
+    
+    <div>Wins: <span id="wins">0</span></div>
+    <div>Loss: <span id="loss">0</span></div>
+    <div>Total Games: <span id="bot-games">0</span></div>
+    
+    </div>
+    
+    </div>
+
+</div>
+
+<!-- WIN MESSAGE -->
+
+<div class="msg-container hide">
+
+<p id="msg">Winner</p>
+<button id="new-btn">New Game</button>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
