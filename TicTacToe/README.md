@@ -69,7 +69,7 @@ git clone https://github.com/SnehasishDas30/tic-tac-toe-web-game.git
 
 Play the game here:
 
-https://snehasishdas30.github.io/tic-tac-toe-web-game/
+https://snehasishdas30.github.io/tic-tac-toe-web-game/TicTacToe/
 
 ## 📌 Future Improvements
 
