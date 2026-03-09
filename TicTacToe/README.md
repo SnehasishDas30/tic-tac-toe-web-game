@@ -57,12 +57,19 @@ This project includes **Player vs Player mode**, **Player vs Bot mode**, move tr
 
 ## 🎯 How to Run
 
-1. Download or clone the repository
-   https://github.com/your-username/tic-tac-toe-web-game.git
+1. Clone the repository
 
-2. Open `index.html` in your browser.
+git clone https://github.com/SnehasishDas30/tic-tac-toe-web-game.git
 
----
+2. Open the project folder
+
+3. Run the game by opening index.html in your browser.
+
+## 🌐 Live Demo
+
+Play the game here:
+
+https://snehasishdas30.github.io/tic-tac-toe-web-game/
 
 ## 📌 Future Improvements
 
