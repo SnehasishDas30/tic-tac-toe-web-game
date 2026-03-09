@@ -31,7 +31,7 @@ This project includes **Player vs Player mode**, **Player vs Bot mode**, move tr
 ## 📸 Screenshots
 
 ### Main Menu
-![Main Menu](screenshots/menu.png)
+![Main Menu]([screenshots/menu.png](https://github.com/SnehasishDas30/tic-tac-toe-web-game/blob/870d8144c6c464ee7ae31ab0ffe676c5705d6e67/TicTacToe/Screenshot%202026-03-09%20174722.png))
 
 ### Game Board
 ![Game Board](screenshots/game.png)
